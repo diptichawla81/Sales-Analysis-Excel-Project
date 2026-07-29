@@ -1,6 +1,6 @@
 # Sales-Analysis-Excel-Project
 Sales Analysis of Vrinda Stores through Excel
- Data Cleaning, analysis, visualization, and dashboard development, the project delivers an interactive reporting solution that supports informed decision-making and business performance monitoring.
+ Data Cleaning, analysis, visualization, and dashboard  development, the project delivers an interactive reporting solution that supports informed decision-making and business performance monitoring.
 
 # 📊 Retail Sales Analysis Using Microsoft Excel
 

@@ -52,7 +52,6 @@ The dataset contains retail sales transaction records, including:
 | Tool | Purpose |
 |------|---------|
 | 📊 Microsoft Excel | Data Analysis & Dashboard Development |
-| 🔄 Power Query | Data Cleaning & Data Transformation |
 | 📈 Pivot Tables | Data Summarization |
 | 📉 Pivot Charts | Data Visualization |
 | 🎛️ Slicers | Interactive Dashboard Filtering |
@@ -101,17 +100,28 @@ The interactive dashboard provides insights into:
 
 ---
 
-# 📁 Repository Structure
+## 📂 Repository Structure
 
-```text
-Retail-Sales-Analysis
+```
+📦 Sales Anlysis Excel Project
+│── 📁 Documentation
+│   ├── Project overview
+│   └── Detailed analysis
 │
-├── 📊 Retail Sales Dashboard.xlsx
-├── 📄 Business Analysis Report.pdf
-├── 🖼️ Dashboard Screenshot.png
-└── 📘 README.md
+│── 📁 Dashboard
+│   └── Final Power BI dashboard
+│
+│── 📁 Dataset
+│   └── Raw data files
+│
+└── README.md
 ```
 
+### Folder Description
+
+- **📁 Documentation** – Contains the project overview, business problem, objectives, methodology, and detailed analysis.
+- **📁 Dashboard** – Contains the final interactive dashboard created for the project.
+- **📁 Dataset** – Contains the raw dataset(s) used for data cleaning, analysis, and visualization.
 ---
 
 # 🖼️ Dashboard Preview
